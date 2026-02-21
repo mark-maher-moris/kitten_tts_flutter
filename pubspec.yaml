@@ -1,5 +1,5 @@
 name: kitten_tts
-description: "A new Flutter plugin project."
+description: "A Flutter plugin for text-to-speech synthesis using the KittenTTS model."
 version: 0.0.1
 homepage:
 
